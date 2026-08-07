@@ -7,94 +7,91 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 
 export default function Layout() {
   const navItems = [
-  {
-    "name": "Features",
-    "href": "#features"
-  },
-  {
-    "name": "Pricing",
-    "href": "#pricing"
-  },
-  {
-    "name": "About",
-    "href": "#about"
-  },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Products",
-    "href": "#products"
-  },
-  {
-    "name": "Testimonials",
-    "href": "#testimonials"
-  },
-  {
-    "name": "Faq",
-    "href": "#faq"
-  }
-];
+    {
+      "name": "Features",
+      "href": "#features"
+    },
+    {
+      "name": "Pricing",
+      "href": "#pricing"
+    },
+    {
+      "name": "About",
+      "href": "#about"
+    },
+    {
+      "name": "Hero",
+      "href": "#hero"
+    },
+    {
+      "name": "Products",
+      "href": "#products"
+    },
+    {
+      "name": "Faq",
+      "href": "#faq"
+    }
+  ];
 
   return (
     <StyleProvider buttonVariant="bubble" siteBackground="noiseGradient" heroBackground="horizonGlow">
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarCentered
-      logo="AI Studio"
-      ctaButton={{
-        text: "Get Started",
-        href: "#contact",
-      }}
-     navItems={navItems} />
+          logo="AI Studio"
+          ctaButton={{
+            text: "Get Started",
+            href: "#contact",
+          }}
+          navItems={navItems}
+        />
       </SectionErrorBoundary>
       <main className="flex-grow">
         <Outlet />
       </main>
       <SectionErrorBoundary name="footer">
         <FooterSimple
-      brand="AI Studio"
-      columns={[
-        {
-          title: "Products",
-          items: [
+          brand="AI Studio"
+          columns={[
             {
-              label: "UI Engine",
+              title: "Products",
+              items: [
+                {
+                  label: "UI Engine",
+                  href: "#",
+                },
+                {
+                  label: "Analytics",
+                  href: "#",
+                },
+              ],
+            },
+            {
+              title: "Support",
+              items: [
+                {
+                  label: "Help",
+                  href: "#",
+                },
+                {
+                  label: "Docs",
+                  href: "#",
+                },
+              ],
+            },
+          ]}
+          copyright="© 2024 AI Studio. All rights reserved."
+          links={[
+            {
+              label: "Privacy Policy",
               href: "#",
             },
             {
-              label: "Analytics",
+              label: "Terms of Service",
               href: "#",
             },
-          ],
-        },
-        {
-          title: "Support",
-          items: [
-            {
-              label: "Help",
-              href: "#",
-            },
-            {
-              label: "Docs",
-              href: "#",
-            },
-          ],
-        },
-      ]}
-      copyright="© 2024 AI Studio. All rights reserved."
-      links={[
-        {
-          label: "Privacy Policy",
-          href: "#",
-        },
-        {
-          label: "Terms of Service",
-          href: "#",
-        },
-      ]}
-    />
+          ]}
+        />
       </SectionErrorBoundary>
     </StyleProvider>
   );
