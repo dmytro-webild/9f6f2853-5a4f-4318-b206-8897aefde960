@@ -1,22 +1,22 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 @import "tailwindcss";
 @import "./styles/masks.css";
 @import "./styles/animations.css";
 
 :root {
-  /* @colorThemes/lightTheme/grayNavyBlue */
-  --background: #050012;
-  --card: #040121;
-  --foreground: #f0e6ff;
-  --primary-cta: #c89bff;
-  --primary-cta-text: #050012;
-  --secondary-cta: #1d123b;
-  --secondary-cta-text: #f0e6ff;
-  --accent: #684f7b;
-  --background-accent: #65417c;
+  /* Warm Organic Palette */
+  --background: #0f0c1b;
+  --card: #18142a;
+  --foreground: #f8f4f1;
+  --primary-cta: #ff7d56;
+  --primary-cta-text: #0f0c1b;
+  --secondary-cta: #2a1f3a;
+  --secondary-cta-text: #f8f4f1;
+  --accent: #c29288;
+  --background-accent: #422336;
 
   /* @layout/border-radius/rounded */
-  --radius: 0.5rem;
+  --radius: 1rem;
 
   /* @layout/content-width/medium */
   --width-content-width: clamp(40rem, 72.5vw, 100rem);
@@ -88,8 +88,8 @@
   --color-background-accent: var(--background-accent);
 
   /* Fonts */
-  --font-sans: 'Inter Tight', sans-serif;
-  --font-tight: "Inter Tight", sans-serif;
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-tight: 'Plus Jakarta Sans', sans-serif;
   --font-mono: monospace;
 
   /* Border Radius */
@@ -125,7 +125,7 @@
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: rgba(255, 255, 255, 1) rgba(255, 255, 255, 0);
+  scrollbar-color: rgba(255, 255, 255, 0.2) rgba(0, 0, 0, 0);
 }
 
 html {
@@ -137,7 +137,7 @@ body {
   margin: 0;
   background-color: var(--background);
   color: var(--foreground);
-  font-family: 'Inter Tight', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   position: relative;
   min-height: 100vh;
   overscroll-behavior: none;
@@ -150,33 +150,31 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: 'Inter Tight', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
 }
-
-/* Default card/button styles. Template theme.css imports come after this file
-   in template routes, so template-specific styles win there. */
 
 .card {
   /* WEBILD_CARD_STYLE */
-  /* @cards/inset */
-  background: color-mix(in srgb, var(--color-card) 95%, var(--color-accent) 5%);
-  box-shadow:
-    inset 2px 2px 4px color-mix(in srgb, var(--color-foreground) 8%, transparent),
-    inset -2px -2px 4px color-mix(in srgb, var(--color-background) 20%, transparent);
+  background: color-mix(in srgb, var(--color-card) 92%, var(--color-accent) 8%);
+  border: 1px solid color-mix(in srgb, var(--color-foreground) 10%, transparent);
+  box-shadow: 0 12px 32px -8px color-mix(in srgb, var(--color-background-accent) 30%, transparent);
+  border-radius: var(--radius);
 }
 
 .primary-button {
   /* WEBILD_PRIMARY_BUTTON */
-  /* @primaryButtons/double-inset */
   background: var(--color-primary-cta);
-  box-shadow: color-mix(in srgb, var(--color-background) 15%, transparent) 0px 4px 10px 0px inset, color-mix(in srgb, var(--color-background) 15%, transparent) 0px -4px 8px 0px inset;
+  color: var(--color-primary-cta-text);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px -2px color-mix(in srgb, var(--color-primary-cta) 45%, transparent);
 }
 
 .secondary-button {
   /* WEBILD_SECONDARY_BUTTON */
-  /* @secondaryButtons/glass */
-  backdrop-filter: blur(8px);
-  background: linear-gradient(to bottom right, color-mix(in srgb, var(--color-secondary-cta) 80%, transparent), var(--color-secondary-cta));
-  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  border: 1px solid var(--color-secondary-cta);
+  backdrop-filter: blur(12px);
+  background: color-mix(in srgb, var(--color-secondary-cta) 80%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-foreground) 15%, transparent);
+  color: var(--color-secondary-cta-text);
+  border-radius: var(--radius);
+  box-shadow: 0 2px 10px color-mix(in srgb, black 25%, transparent);
 }
