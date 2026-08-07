@@ -52,7 +52,7 @@ const HeroInline = () => {
     >
       <HeroBackgroundSlot />
       <ImageOrVideo
-        imageSrc={"http://img.b2bpic.net/free-photo/abstract-digital-background-with-circuit-board-pattern_9975-32858.jpg"}
+        imageSrc={"https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2000&auto=format&fit=crop"}
         className="absolute inset-0 object-cover w-full h-full rounded-none"
       />
 
