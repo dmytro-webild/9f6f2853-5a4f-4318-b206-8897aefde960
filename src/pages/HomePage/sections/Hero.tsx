@@ -64,7 +64,7 @@ const HeroInline = () => {
       <div className="relative z-10 mx-auto pt-35 w-content-width">
         <div className="flex flex-col gap-3 w-full md:w-6/10 lg:w-1/2 xl:w-45/100 2xl:w-4/10">
           <div className="mb-1 px-3 py-1 w-fit text-sm card rounded">
-            <p>{"AI Powered Design"}</p>
+            <p>{"Grow smarter"}</p>
           </div>
 
           <TextAnimation

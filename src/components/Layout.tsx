@@ -38,7 +38,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarCentered
-          logo="AI Studio"
+          logo="Korvio"
           ctaButton={{
             text: "Get Started",
             href: "#contact",
@@ -51,7 +51,7 @@ export default function Layout() {
       </main>
       <SectionErrorBoundary name="footer">
         <FooterSimple
-          brand="AI Studio"
+          brand="Korvio"
           columns={[
             {
               title: "Products",
@@ -80,7 +80,7 @@ export default function Layout() {
               ],
             },
           ]}
-          copyright="© 2024 AI Studio. All rights reserved."
+          copyright="© 2024 Korvio. All rights reserved."
           links={[
             {
               label: "Privacy Policy",
